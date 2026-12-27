@@ -6,3 +6,6 @@ IndexedDB mit transaktionaler Speicherung, Migration aus LocalStorage (Original 
 
 ## Version 0.3 – Typewriter Studio
 Open the writing tab and select Typewriter Studio. Adjust brightness, temperature, night mode and synthesized sound in the settings. The existing rich-text editor is moved into the studio without changing its storage or export handlers. Preferences are stored separately in localStorage. The light is a simulated effect, not hardware display brightness. Browser and iPhone runtime testing remains necessary.
+
+## 0.4
+Precision Typewriter: beweglicher beleuchteter Schreibkopf, Stempelanimation, untere Schreibzeile und einstellbarer Zeilenabstand (1,2–3,0). Einstellungen lokal gespeichert. Manuskript und Exportlayout unverändert. Browser-/iPhone-Praxistests ausstehend.
