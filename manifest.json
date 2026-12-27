@@ -1,1 +1,21 @@
-{"name":"Scriptora – Schreibstudio","short_name":"Scriptora","start_url":"./","scope":"./","display":"standalone","background_color":"#eee8dc","theme_color":"#eee8dc","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"},{"src":"icon192.png","sizes":"192x192","type":"image/png"}]}
+{
+  "name": "Scriptora – Schreibstudio",
+  "short_name": "Scriptora",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101115",
+  "theme_color": "#101115",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -9,3 +9,6 @@ Open the writing tab and select Typewriter Studio. Adjust brightness, temperatur
 
 ## 0.4
 Precision Typewriter: beweglicher beleuchteter Schreibkopf, Stempelanimation, untere Schreibzeile und einstellbarer Zeilenabstand (1,2–3,0). Einstellungen lokal gespeichert. Manuskript und Exportlayout unverändert. Browser-/iPhone-Praxistests ausstehend.
+
+## 0.5
+Dark manifest defaults, dynamic browser theme color and optional fullscreen in supported browsers. Installed window chrome may require reinstalling the PWA; iOS fullscreen support varies.
