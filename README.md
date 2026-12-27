@@ -12,3 +12,9 @@ Precision Typewriter: beweglicher beleuchteter Schreibkopf, Stempelanimation, un
 
 ## 0.5
 Dark manifest defaults, dynamic browser theme color and optional fullscreen in supported browsers. Installed window chrome may require reinstalling the PWA; iOS fullscreen support varies.
+
+## Version 0.6
+Papieransicht mit simulierter Walzenperspektive, fünf Papierarten, drei proportionalen Formaten, vier Layouts und eigenständigen Notizprojekten. Die Papieransicht ist eine kontinuierliche visuelle Simulation, keine physische Seitensatz-Engine. Bestehende IndexedDB bleibt erhalten.
+
+## Version 0.7
+Mechanik, Absatz-Ausrichtung, Zoom, Schriftgröße, Seitenränder und gemeinsame Lichtsimulation. Browser- und EPUB-Tests noch ausstehend.
