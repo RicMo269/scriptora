@@ -3,3 +3,6 @@ Upload all files at repository root, enable GitHub Pages from main / root. Open 
 
 ## Version 0.2
 IndexedDB mit transaktionaler Speicherung, Migration aus LocalStorage (Original bleibt erhalten), Speicherstatus, bis zu 30 lokale Bibliotheksstände (bei Änderungen etwa alle fünf Minuten und vor Löschungen/Importen), Einzelbuch-Export .scriptora und Bibliotheksbackup JSON. Import ersetzt die Bibliothek nach Bestätigung; vorher wird ein lokaler Stand gesichert. Externe Backups über Dateien/iCloud Drive manuell speichern. Kein automatischer Cloud-Abgleich. Browserdaten können auch IndexedDB löschen. Nur eine App-Instanz gleichzeitig bearbeiten. Bilder werden weiterhin nicht unterstützt. Vor Updates extern sichern. Browser- und iPhone-Laufzeittests stehen aus.
+
+## Version 0.3 – Typewriter Studio
+Open the writing tab and select Typewriter Studio. Adjust brightness, temperature, night mode and synthesized sound in the settings. The existing rich-text editor is moved into the studio without changing its storage or export handlers. Preferences are stored separately in localStorage. The light is a simulated effect, not hardware display brightness. Browser and iPhone runtime testing remains necessary.
